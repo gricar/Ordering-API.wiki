@@ -15,7 +15,7 @@ docker run -d --name fasttechfoods-rabbitmq --hostname messagebroker --network f
 ### Banco de dados
 
 ```
-docker run --name fasttechfoods-ordering-db --hostname ordering-mssql --network fasttechfoods-network -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd1" -p 1433:1433 -d mcr.microsoft.com/mssql/server:2022-latest
+docker run --name fasttechfoods-ordering-db --hostname ordering-mssql --network fasttechfoods-network -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=TC5HackathonFIAP" -p 1433:1433 -d mcr.microsoft.com/mssql/server:2022-latest
 ```
 
 ### Micro serviço
