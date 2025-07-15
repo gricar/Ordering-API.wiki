@@ -28,5 +28,11 @@ docker build -t gricardo10/fasttechfoods/ordering-api -f .\src\Ordering.API\Dock
 
 ### Run
 ```
-docker run --name fasttechfoods-ordering-api -p "6002:8080" -e "ASPNETCORE_ENVIRONMENT=Development" --network fasttechfoods-network gricardo10/fasttechfoods/ordering-api
+docker run --name fasttechfoods-ordering-api `
+           --network fasttechfoods-network `
+           -p 6002:8080 `
+           -e "ASPNETCORE_ENVIRONMENT=Development" `
+           -e "ConnectionStrings__Database=Server=ordering-mssql;Database=FastTechFoods;User Id=sa;Password=TC5HackathonFIAP;Encrypt=False;TrustServerCertificate=True" `
+           -e "ConnectionStrings__RabbitMq=amqp://messagebroker:5672" `
+           gricardo10/fasttechfoods/ordering-api
 ```
