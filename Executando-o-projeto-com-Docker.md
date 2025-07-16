@@ -23,7 +23,12 @@ docker run --name fasttechfoods-ordering-db --hostname ordering-mssql --network 
 ### Build
 
 ```
-docker build -t gricardo10/fasttechfoods/ordering-api -f .\src\Ordering.API\Dockerfile .
+docker build -t gricardo10/fasttechfoods-ordering-api -f .\src\Ordering.API\Dockerfile .
+```
+
+### Push (Kubernetes only)
+````
+docker push gricardo10/fasttechfoods-ordering-api
 ```
 
 ### Run
@@ -34,5 +39,5 @@ docker run --name fasttechfoods-ordering-api `
            -e "ASPNETCORE_ENVIRONMENT=Development" `
            -e "ConnectionStrings__Database=Server=ordering-mssql;Database=FastTechFoods;User Id=sa;Password=TC5HackathonFIAP;Encrypt=False;TrustServerCertificate=True" `
            -e "ConnectionStrings__RabbitMq=amqp://messagebroker:5672" `
-           gricardo10/fasttechfoods/ordering-api
+           gricardo10/fasttechfoods-ordering-api
 ```
