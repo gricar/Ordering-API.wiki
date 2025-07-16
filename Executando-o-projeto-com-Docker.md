@@ -27,9 +27,11 @@ docker build -t gricardo10/fasttechfoods-ordering-api -f .\src\Ordering.API\Dock
 ```
 
 ### Push (Kubernetes only)
-````
+
+```
 docker push gricardo10/fasttechfoods-ordering-api
 ```
+
 
 ### Run
 ```
